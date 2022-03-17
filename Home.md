@@ -1,6 +1,7 @@
 Welcome to the Scrooge Rental API Wiki! ;)
 
-Check out:
+
+# `How to?`
 
 * _[[Set up SQL Server, execute migrations & seed initial data|Set-up-SQL-Server]]_ 
 * _[[Set up Azure Service Bus|Set-up-Azure-Service-Bus]]_ 
