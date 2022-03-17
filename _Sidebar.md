@@ -5,4 +5,4 @@
 * _[Azure Cloud](https://azure.microsoft.com/en-us/)_ account `required`
 * _[App Harbor](https://appharbor.com/)_ account `required`
 ### How To?
-* _[[(bg) Правила за именуване|Правила-за-именуване]]_ 
+* _[[Use SQL Server with Docker container|SQL-Server-in-Docker-container]]_ 
